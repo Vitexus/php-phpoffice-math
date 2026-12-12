@@ -1,0 +1,5 @@
+php-phpoffice-math (0.3.0+git20261018.fefb7ac-1) unstable; urgency=medium
+
+  * Initial Debian packaging
+
+ -- Vítězslav Dvořák <vitezslav.dvorak@spojenet.cz>  Sat, 12 Dec 2026 22:12:00 +0100

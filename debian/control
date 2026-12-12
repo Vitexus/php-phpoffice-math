@@ -1,0 +1,16 @@
+Source: php-phpoffice-math
+Section: php
+Priority: optional
+Maintainer: Vítězslav Dvořák <vitezslav.dvorak@spojenet.cz>
+Build-Depends: debhelper-compat (= 13), pkg-php-tools, jq, appstream
+Standards-Version: 4.6.2
+Homepage: https://phpoffice.github.io/Math/
+Vcs-Git: https://github.com/Vitexus/php-phpoffice-math.git
+Vcs-Browser: https://github.com/Vitexus/php-phpoffice-math
+
+Package: php-phpoffice-math
+Architecture: all
+Depends: ${misc:Depends}, composer, php-mbstring, php-xml
+Description: PHP library to manipulate Math Formula
+ Math is a PHP library for reading and writing mathematical formulas in
+ MathML and OfficeMathML formats.

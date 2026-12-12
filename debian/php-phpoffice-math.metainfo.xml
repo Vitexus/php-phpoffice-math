@@ -1,0 +1,14 @@
+<component type="generic">
+  <id>cz.vitexsoftware.php-phpoffice-math</id>
+  <metadata_license>MIT</metadata_license>
+  <project_license>MIT</project_license>
+  <name>PHPOffice Math</name>
+  <summary>Manipulate mathematical formulas in PHP</summary>
+  <description>
+    <p>Math is a PHP library for reading and writing mathematical formulas in MathML and OfficeMathML formats.</p>
+  </description>
+  <developer id="cz.vitexsoftware">
+    <name>Vitex Software</name>
+  </developer>
+  <icon type="stock">package-x-generic</icon>
+</component>

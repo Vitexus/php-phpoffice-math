@@ -1,0 +1,3 @@
+src/Math/* usr/share/php/PhpOffice/Math/
+debian/autoload.php  usr/share/php/PhpOffice/Math/
+debian/php-phpoffice-math.metainfo.xml usr/share/metainfo/
