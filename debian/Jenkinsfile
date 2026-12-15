@@ -268,7 +268,7 @@ distributions.each { distro ->
         def artifacts = []
         def buildVer = ''
 
-        node("${architecture} && !amd64_jenkins-agent_linux") {
+        node("${architecture} && !jenkins-agent") {
             ansiColor('xterm') {
                 def root = nodeLocalRoot()
                 def buildId = localBuildId(distroCode, architecture)
