@@ -10,7 +10,7 @@ Vcs-Browser: https://github.com/Vitexus/php-phpoffice-math
 
 Package: php-phpoffice-math
 Architecture: all
-Depends: ${misc:Depends}, composer, php-mbstring, php-xml
+Depends: ${misc:Depends}, php-mbstring, php-xml
 Description: PHP library to manipulate Math Formula
  Math is a PHP library for reading and writing mathematical formulas in
  MathML and OfficeMathML formats.
